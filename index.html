@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BHARAT AKASH VVIP</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+        :root {
+            --gold: #FFD700;
+            --red-gold-gradient: linear-gradient(to right, #FF7F50, #FFD700);
+            --bg-gradient: radial-gradient(circle at center, #2e084d 0%, #0c021a 70%);
+            --button-gradient: linear-gradient(45deg, #FFD700, #FFC000, #FFD700, #FFC000);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #000;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            padding: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--bg-gradient);
+            z-index: -1;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 600px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .logo-container {
+            margin-bottom: 20px;
+            position: relative;
+            animation: pulse 2s infinite ease-in-out;
+        }
+
+        .logo-container img {
+            max-width: 150px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px var(--gold);
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 15px 40px;
+            margin-top: 25px;
+            font-size: 1.2em;
+            font-weight: 700;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 12px;
+            background: var(--button-gradient);
+            border: none;
+            box-shadow: 0 0 15px var(--gold);
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+            animation: button-pop 0.5s ease-out;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px var(--gold);
+        }
+
+        .cta-text {
+            margin-top: 30px;
+            color: rgba(255, 255, 255, 0.9);
+            animation: text-slide 1.5s ease-out forwards;
+            opacity: 0;
+        }
+
+        @keyframes text-slide {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .cta-text h2 {
+            font-size: 2em;
+            text-transform: uppercase;
+            background: var(--red-gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+            animation: neon-glow 1.5s infinite alternate;
+        }
+
+        .cta-text p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        .disclaimer {
+            margin-top: 30px;
+            font-size: 0.8em;
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 15px var(--gold); }
+            50% { transform: scale(1.03); box-shadow: 0 0 30px var(--gold); }
+            100% { transform: scale(1); box-shadow: 0 0 15px var(--gold); }
+        }
+
+        @keyframes neon-glow {
+            from { text-shadow: 0 0 5px #fff, 0 0 10px var(--gold); }
+            to { text-shadow: 0 0 10px #fff, 0 0 20px var(--gold), 0 0 30px var(--gold); }
+        }
+
+        @media (max-width: 768px) {
+            .cta-button {
+                padding: 12px 30px;
+                font-size: 0.9em;
+            }
+            .cta-text h2 {
+                font-size: 1.5em;
+            }
+            .cta-text p {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="logo-container">
+            <!-- PENTING: Pastikan file 'logo-new-a.jpg' ada di folder yang sama persis dengan 'index.html' -->
+            <img src="logo-new-a.jpg" alt="Logo Baru VVIP Channel">
+        </div>
+
+        <a href="https://t.me/+ny52pm0SBkE3MDU9" class="cta-button" target="_blank">
+            JOIN VVIP CHANNEL
+        </a>
+
+        <div class="cta-text">
+            <h2>READY TO MAKE SOME CASH, YAAR?</h2>
+            <p>
+                Get ready for some serious winning! Join our <strong>BHT CLUB CHANNEL</strong> for mind-blowing predictions, exclusive bonuses, and the ultimate thrill. This is a <strong>...</strong>
+            </p>
+        </div>
+
+        <div class="disclaimer">
+            <p>*Disclaimer: All betting involves risk. Please gamble responsibly. Only for entertainment purposes. We are not responsible for any losses.</p>
+        </div>
+    </div>
+</body>
+</html>
